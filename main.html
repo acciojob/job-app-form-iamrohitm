@@ -8,7 +8,7 @@
 
 <body>
 	<!-- Job Application Form -->
-	<form action="#" method="post">
+	<form action="#" method="POST">
 		<h1>Job Application Form</h1>
 
 		<!-- Name (required) -->
@@ -26,19 +26,20 @@
 		<!-- Gender (required, radios use name="gender") -->
 		<fieldset>
 			<legend>Gender*</legend>
+
 			<input type="radio" id="gender-male" name="gender" value="male" required>
 			<label for="gender-male">Male</label>
 
-			<input type="radio" id="gender-female" name="gender" value="female">
+			<input type="radio" id="gender-female" name="gender" value="female" required>
 			<label for="gender-female">Female</label>
 
-			<input type="radio" id="gender-other" name="gender" value="other">
+			<input type="radio" id="gender-other" name="gender" value="other" required>
 			<label for="gender-other">Other</label>
 		</fieldset>
 
 		<!-- Laptop Brands dropdown -->
 		<div>
-			<label for="laptop">Preferred Laptop Brand</label>
+			<label for="laptop">Laptop Brands</label>
 			<select id="laptop" name="laptop">
 				<option value="">--Select Brand--</option>
 				<option value="apple">Apple</option>
@@ -73,11 +74,11 @@
 
 		<!-- Submit Button -->
 		<div>
-			<button type="submit">Submit Application</button>
+			<button type="submit">Submit</button>
 		</div>
 	</form>
 
-    <script type="text/javascript" src="./script.js"></script>
+	<script type="text/javascript" src="./script.js"></script>
 </body>
 
 </html>
